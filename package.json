@@ -1,0 +1,25 @@
+{
+  "name": "orange_hrm",
+  "version": "1.0.0",
+  "description": "Automation with cypress",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DenFerOli/Orange-HRM-Cypress-.git"
+  },
+  "author": "Denis Fernando de Oliveira",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DenFerOli/Orange-HRM-Cypress-/issues"
+  },
+  "homepage": "https://github.com/DenFerOli/Orange-HRM-Cypress-#readme",
+  "devDependencies": {
+    "cypress": "^15.13.1"
+  }
+}
